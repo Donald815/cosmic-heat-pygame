@@ -141,6 +141,7 @@ last_shot_time = 0
 while running:
 
     for event in pygame.event.get():
+        is_shooting = True             # alway shooting
         if event.type == pygame.QUIT:
             running = False
 
